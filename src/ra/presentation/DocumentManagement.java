@@ -92,6 +92,10 @@ public class DocumentManagement {
 
             if (ans.equalsIgnoreCase("N")){
                 isContinue = false;
+            } else if (ans.equalsIgnoreCase("Y")) {
+                isContinue = true;
+            } else {
+                break;
             }
         }
     }
